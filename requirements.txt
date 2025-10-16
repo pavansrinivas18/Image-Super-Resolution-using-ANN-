@@ -1,0 +1,5 @@
+streamlit
+tensorflow
+tensorflow-datasets
+numpy
+Pillow
